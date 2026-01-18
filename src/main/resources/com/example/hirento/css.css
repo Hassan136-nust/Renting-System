@@ -1,0 +1,15 @@
+.pane{
+    -fx-background-color:linear-gradient(to right, #2f3542, #ced6e0);
+}
+
+.btn{
+    -fx-background-color: #2f3542;
+    -fx-border-radius:10px;
+    -fx-text-fill:white;
+
+}
+.btn:hover{
+    -fx-background-color:#dfe4ea;
+    -fx-scale-x:1;
+    -fx-scale-y:1;
+}

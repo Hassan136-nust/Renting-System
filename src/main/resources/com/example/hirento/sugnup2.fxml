@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="997.0" prefWidth="1481.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.hirento.Signup2">
+
+    <children>
+        <ImageView fitHeight="1177.0" fitWidth="1901.0" layoutX="21.0" layoutY="20.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@shapelined-_JBKdviweXI-unsplash.jpg" />
+            </image>
+        </ImageView>
+        <VBox fx:id="nextVBox" alignment="CENTER" layoutX="645.0" layoutY="336.0" prefHeight="516.0" prefWidth="362.0" spacing="20" style="-fx-background-color: #000000; -fx-background-radius: 10; -fx-padding: 20; -fx-visible: false;">
+            <children>
+                <Label text="SIGN UP - Step 2" textFill="WHITE">
+                    <font>
+                        <Font name="Berlin Sans FB Demi Bold" size="43.0" />
+                    </font>
+                </Label>
+                <Label text="Password" textFill="WHITE">
+                    <font>
+                        <Font name="Berlin Sans FB Demi Bold" size="16.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="tf_password" promptText="Enter password" style="-fx-background-color: #444444; -fx-text-fill: white; -fx-prompt-text-fill: #888888; -fx-border-color: #888888; -fx-border-radius: 5px;" />
+                <Label text="Email:" textFill="WHITE">
+                    <font>
+                        <Font name="Berlin Sans FB Demi Bold" size="16.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="tf_email" promptText="Enter email" style="-fx-background-color: #444444; -fx-text-fill: white; -fx-prompt-text-fill: #888888; -fx-border-color: #888888; -fx-border-radius: 5px;" />
+                <Label text="Type:" textFill="WHITE">
+                    <font>
+                        <Font name="Berlin Sans FB Demi Bold" size="16.0" />
+                    </font>
+                </Label>
+                <ListView fx:id="list" prefHeight="73.0" prefWidth="322.0" style="-fx-background-color: #444444;" />
+                <HBox alignment="CENTER" spacing="10">
+                    <children>
+                        <Button fx:id="nextButton2" onAction="#handleNext" prefWidth="100" style="-fx-background-color: #FFFFFF; -fx-text-fill: black; -fx-font-size: 14px; -fx-background-radius: 5px;" text="Next" />
+                        <Button fx:id="loginButton2" prefWidth="100" style="-fx-background-color: #FFFFFF; -fx-text-fill: black; -fx-font-size: 14px; -fx-background-radius: 5px;" text="Login" />
+                    </children>
+                </HBox>
+                <Button fx:id="exitButton2" prefWidth="100" style="-fx-background-color: #FFFFFF; -fx-text-fill: black; -fx-font-size: 14px; -fx-background-radius: 5px;" text="Exit" />
+            </children>
+        </VBox>
+        <ImageView fx:id="logo" fitHeight="238.0" fitWidth="247.0" layoutX="236.0" layoutY="230.0" pickOnBounds="true" preserveRatio="true">
+            <image>
+                <Image url="@Cream_Black_Elegant_Monogram_Initial_Name_Logo-removebg-preview.png" />
+            </image>
+        </ImageView>
+    </children>
+</AnchorPane>
